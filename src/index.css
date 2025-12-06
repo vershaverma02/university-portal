@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer utilities {
+  .animate-marquee-horizontal {
+    animation: marqueeHorizontal 22s linear infinite;
+  }
+}
+
+@keyframes marqueeHorizontal {
+  0% {
+    transform: translateX(100vw);
+  }
+  100% {
+    transform: translateX(-100vw);
+  }
+}
